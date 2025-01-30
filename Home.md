@@ -1,1 +1,1 @@
-[The specs]
+[The specs](https://github.com/incrhst/lexarav2/wiki/IP-Management-System-Prompt)
